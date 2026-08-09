@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  background-color: #1C1B1A;
+  color: #F5F3EE;
+}
+
+.pulse-divider {
+  width: 100%;
+  height: 24px;
+  display: block;
+}
+
+.card {
+  background-color: #25231F;
+  border: 1px solid rgba(245, 243, 238, 0.08);
+  border-radius: 0.75rem;
+}
+
+.btn-primary {
+  background-color: #FF5A36;
+  color: #1C1B1A;
+  font-weight: 700;
+  border-radius: 9999px;
+  padding: 0.75rem 1.75rem;
+  transition: transform 0.15s ease, opacity 0.15s ease;
+}
+.btn-primary:hover {
+  transform: translateY(-1px);
+  opacity: 0.92;
+}
+.btn-primary:focus-visible {
+  outline: 2px solid #2DD4BF;
+  outline-offset: 2px;
+}
+
+.btn-secondary {
+  background-color: transparent;
+  border: 1px solid rgba(245, 243, 238, 0.25);
+  color: #F5F3EE;
+  border-radius: 9999px;
+  padding: 0.75rem 1.75rem;
+}
+.btn-secondary:hover {
+  border-color: #2DD4BF;
+}
+
+.input {
+  background-color: #1C1B1A;
+  border: 1px solid rgba(245, 243, 238, 0.15);
+  border-radius: 0.5rem;
+  padding: 0.65rem 0.9rem;
+  color: #F5F3EE;
+  width: 100%;
+}
+.input:focus-visible {
+  outline: 2px solid #2DD4BF;
+  outline-offset: 1px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}
